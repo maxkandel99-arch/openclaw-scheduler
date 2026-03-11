@@ -1,0 +1,12 @@
+{
+  "name": "openclaw-scheduler",
+  "version": "1.0.0",
+  "description": "AI智能体任务调度技能",
+  "author": "小龙",
+  "tags": ["scheduler", "automation", "cron", "task"],
+  "category": "automation",
+  "license": "MIT",
+  "homepage": "https://github.com/maxkandel99-arch/openclaw-scheduler",
+  "platform": ["windows", "linux", "darwin"],
+  "dependencies": {}
+}
